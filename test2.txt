@@ -1,4 +1,12 @@
-과제를 위한 내용들 
-....
-.
-.....
+LICENSE
+README.md
+bot1.avif
+new.txt
+test.txt
+test2.txt
+test3.txt
+test4.txt
+ttt.txt
+work.txt
+과제.txt
+핵심요약집_2026_컴퓨터활용능력1급필기.pdf
