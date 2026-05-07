@@ -1,0 +1,16 @@
+total 1120
+-rw-r--r-- 1 YUHAN 197121   35823 Apr  2 11:27 LICENSE
+-rw-r--r-- 1 YUHAN 197121     156 Apr  9 09:31 README.md
+-rw-r--r-- 1 YUHAN 197121    4552 Apr  9 10:41 bot1.avif
+-rw-r--r-- 1 YUHAN 197121    1074 May  7 10:22 new.txt
+-rw-r--r-- 1 YUHAN 197121       0 May  7 10:23 rebase.txt
+-rw-r--r-- 1 YUHAN 197121     180 May  7 09:35 s1.txt
+-rw-r--r-- 1 YUHAN 197121     216 May  7 09:35 s2.txt
+-rw-r--r-- 1 YUHAN 197121     394 Apr 16 10:06 test.txt
+-rw-r--r-- 1 YUHAN 197121     172 Apr 30 11:12 test2.txt
+-rw-r--r-- 1 YUHAN 197121      91 Apr  9 10:34 test3.txt
+-rw-r--r-- 1 YUHAN 197121      84 Apr  9 10:37 test4.txt
+-rw-r--r-- 1 YUHAN 197121     851 Apr 16 10:15 ttt.txt
+-rw-r--r-- 1 YUHAN 197121     748 Apr 16 11:16 work.txt
+-rw-r--r-- 1 YUHAN 197121      25 Apr  9 10:28 과제.txt
+-rw-r--r-- 1 YUHAN 197121 1080242 Apr  9 10:26 핵심요약집_2026_컴퓨터활용능력1급필기.pdf
